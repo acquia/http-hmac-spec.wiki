@@ -1,4 +1,4 @@
-# HTTP HMAC Spec
+# HTTP HMAC Spec Wiki
 
 ## Implementations
 
