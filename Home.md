@@ -4,7 +4,7 @@
 
 * PHP - https://github.com/acquia/http-hmac-php
 * Go - https://github.com/acquia/http-hmac-go
-* Java (planned)
+* Java - https://github.com/acquia/http-hmac-java
 * Ruby (planned)
 * JavaScript (planned)
 
